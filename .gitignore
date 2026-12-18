@@ -1,6 +1,0 @@
-node_modules
-dist
-.fake-dist
-.env
-.env.local
-*.log
