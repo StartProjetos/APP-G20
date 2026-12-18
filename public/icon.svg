@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gestão de Expedição">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1366c4"/>
+      <stop offset="1" stop-color="#0a3d7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <!-- gota -->
+  <path d="M256 86c-38 52-72 92-72 134a72 72 0 0 0 144 0c0-42-34-82-72-134z" fill="#ffffff" opacity=".95"/>
+  <path d="M232 214a30 30 0 0 0 24 48" fill="none" stroke="#1366c4" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+  <!-- caminhão -->
+  <rect x="84" y="316" width="220" height="86" rx="12" fill="#ffffff"/>
+  <path d="M312 342h58l42 34v26H312z" fill="#cfe3fa"/>
+  <circle cx="148" cy="414" r="30" fill="#0a3d7a" stroke="#ffffff" stroke-width="12"/>
+  <circle cx="368" cy="414" r="30" fill="#0a3d7a" stroke="#ffffff" stroke-width="12"/>
+  <rect x="106" y="338" width="176" height="10" rx="5" fill="#1366c4"/>
+  <rect x="106" y="360" width="120" height="10" rx="5" fill="#2e9e5b"/>
+</svg>
