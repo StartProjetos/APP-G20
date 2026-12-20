@@ -3,6 +3,7 @@ import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAx
 import PageHeader from '../components/PageHeader.jsx';
 import PeriodPicker, { resolvePeriod } from '../components/PeriodPicker.jsx';
 import StatCard from '../components/StatCard.jsx';
+import StockPanel from '../components/StockPanel.jsx';
 import Icon from '../components/Icon.jsx';
 import { useLoader } from '../hooks/usePolling.js';
 import { getDaily, getSummary } from '../services/dashboard.js';
@@ -64,6 +65,7 @@ export default function DashboardPage() {
 
       {s && (
         <div className="stack">
+          <StockPanel />
           <div className="section-label">Produção realizada (apontamento de produção)</div>
           <div className="grid grid-stats">
             <StatCard label="G20 produzidos" value={fmtInt(s.produced_g20)} icon="factory" tone="blue" />
